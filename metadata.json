@@ -1,0 +1,5 @@
+{
+  "name": "RailSim 3D Pro",
+  "description": "A sophisticated 3D train simulation platform featuring multiple lines, dynamic stations, and real-time train controls using React Three Fiber.",
+  "requestFramePermissions": []
+}
